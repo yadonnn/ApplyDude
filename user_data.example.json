@@ -1,0 +1,107 @@
+{
+	"basic_info": {
+		"name_ko": "홍길동",
+		"name_en": "Hong Gildong",
+		"name_cn": "洪吉童",
+		"gender": "남",
+		"birth_date": "1990-01-01",
+		"email": "example@email.com",
+		"phone": "010-0000-0000",
+		"address": {
+			"zip_code": "12345",
+			"main": "서울특별시 강남구 테헤란로 123",
+			"detail": "101동 101호"
+		},
+		"nationality": "대한민국",
+		"military": {
+			"status": "군필",
+			"branch": "육군",
+			"rank": "병장",
+			"start_date": "2010-01",
+			"end_date": "2012-01",
+			"discharge_type": "만기제대"
+		},
+		"disability": "비대상",
+		"veteran": "비대상",
+		"hobby": "독서",
+		"specialty": "프로그래밍"
+	},
+	"education": [
+		{
+			"level": "고등학교",
+			"name": "○○고등학교",
+			"location": "서울",
+			"category": "인문계",
+			"status": "졸업",
+			"day_night": "주간",
+			"entrance_date": "2006-03",
+			"graduation_date": "2009-02"
+		},
+		{
+			"level": "대학교",
+			"degree": "학사",
+			"name": "○○대학교",
+			"location": "서울",
+			"campus": "본교",
+			"category": "4년제",
+			"status": "졸업",
+			"entrance_date": "2009-03",
+			"graduation_date": "2013-02",
+			"entrance_type": "신입학",
+			"major": {
+				"name": "컴퓨터공학",
+				"type": "주전공",
+				"category": "공학계열"
+			},
+			"gpa": "3.5",
+			"gpa_scale": "4.5"
+		}
+	],
+	"careers": [
+		{
+			"company": "○○회사",
+			"employment_type": "정규직",
+			"status": "재직중",
+			"start_date": "2013-03-01",
+			"end_date": null,
+			"department": "개발팀",
+			"position": "대리",
+			"responsibilities": "백엔드 개발",
+			"resignation_reason": null,
+			"salary": null
+		}
+	],
+	"skills": {
+		"languages": [
+			{
+				"language": "한국어",
+				"level": "원어민"
+			},
+			{
+				"language": "영어",
+				"speaking": "중급",
+				"writing": "중급",
+				"reading": "상급"
+			}
+		],
+		"certifications": [],
+		"technical": [
+			"Python",
+			"JavaScript",
+			"SQL"
+		]
+	},
+	"cover_letter": {
+		"motivation": "[지원 동기를 입력하세요]",
+		"experience": "[경험을 입력하세요]",
+		"growth_potential": "[성장 가능성을 입력하세요]",
+		"closing": "[마무리 인사를 입력하세요]"
+	},
+	"preferences": {
+		"desired_position": "개발자",
+		"desired_salary": "협의",
+		"available_date": "즉시",
+		"willing_to_relocate": false,
+		"application_channel": "직접지원"
+	}
+}

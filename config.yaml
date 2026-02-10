@@ -1,0 +1,39 @@
+# Job Application Agent Configuration
+
+llm:
+  model_name: "gemini-2.5-flash-lite"
+  temperature: 0.2
+  max_output_tokens: 1024
+
+browser:
+  target_url: "https://google.com"
+  headless: false
+  viewport:
+    width: 1280
+    height: 960
+  user_data_dir: "user_data_dir"
+  args:
+    - "--disable-blink-features=AutomationControlled"
+    - "--disable-infobars"
+    - "--disable-dev-shm-usage"
+    - "--no-sandbox"
+  ignore_default_args:
+    - "--enable-automation"
+
+scraper:
+  scroll_overlap_px: 200
+  max_screenshots: 10
+  output_dir: "output"
+  js_files:
+    dom_utils: "js/domUtils.js"
+    bounding_box: "js/boundingBox.js"
+
+agent:
+  max_actions: 50
+  action_delay: 0.5  # seconds between actions
+
+paths:
+  user_data_path: "user_data.json"
+  logs_dir: "logs"
+
+debug: false

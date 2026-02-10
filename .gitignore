@@ -1,0 +1,32 @@
+# Dependencies
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# Environment & Secrets
+.env
+*.env
+
+# Personal Data (IMPORTANT: Do not commit!)
+user_data.json
+
+# Browser session data
+user_data_dir/
+
+# Logs
+logs/
+
+# Screenshots & Test outputs
+output/
+*.png
+test_report.json
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
